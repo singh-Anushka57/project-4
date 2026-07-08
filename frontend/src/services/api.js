@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // Get backend API URL from environment variables
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+const API_URL = import.meta.env.VITE_API_URL || (import.meta.env.DEV ? 'http://localhost:5000' : 'https://project-4-gz49.onrender.com');
 
 // Global cache for news articles
 // We can preserve it in sessionStorage so it persists across page refreshes during the session
