@@ -266,7 +266,7 @@ export const summarizeArticle = async (text, articleTitle = '') => {
   if (frontendGeminiKey) {
     console.log('Sending direct summarization request from frontend...');
     try {
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent?key=${frontendGeminiKey}`;
+      const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${frontendGeminiKey}`;
       const payload = {
         contents: [
           {
